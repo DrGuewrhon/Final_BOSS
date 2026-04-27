@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "280578005053",
+    "project_id": "myshoppinglist-a9928",
+    "storage_bucket": "myshoppinglist-a9928.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280578005053:android:8f4d7266be152610af3254",
+        "android_client_info": {
+          "package_name": "com.example.myshoppinglist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUquL1HtWRIthsqnmToFHFYd3oIt8uVk0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

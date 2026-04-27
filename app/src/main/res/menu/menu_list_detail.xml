@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_share"
+        android:title="שתף רשימה"
+        android:icon="@android:drawable/ic_menu_share"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_timer"
+        android:title="טיימר קנייה"
+        android:icon="@android:drawable/ic_lock_idle_alarm"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_tts"
+        android:title="קרא את הרשימה"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_reminder"
+        android:title="הגדר תזכורת"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_clear_checked"
+        android:title="מחק פריטים שנקנו"
+        app:showAsAction="never"/>
+
+</menu>
